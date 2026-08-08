@@ -27,3 +27,7 @@ Fake news spreads rapidly across social media and online platforms, making it cr
 - **Language:** Python
 - **Libraries:** Pandas, NumPy, Matplotlib, Scikit-Learn
 - **Algorithms & Techniques:** TF-IDF Vectorization, Logistic Regression Classification
+
+
+## Future scope
+** Currently, my project uses TF-IDF and Logistic Regression for fake news classification. In the future, it can be deployed as a web application using Streamlit or Flask. The system can also be improved by using advanced NLP and deep-learning models, adding multilingual support, URL-based news analysis, explainable AI, confidence scores, and continuous retraining with newly available data.
