@@ -1,3 +1,11 @@
 .ipynb_checkpoints/
 __pycache__/
 *.pklfake_news.csv 
+venv/
+node_modules/
+__pycache__/
+*.pyc
+.vite/
+dist/
+fake_news.csv
+*.zip

@@ -1,0 +1,20 @@
+:root { font-family: system-ui, sans-serif; color-scheme: light dark; }
+body { margin: 0; background: #0f172a; color: #e2e8f0; }
+.container { max-width: 720px; margin: 0 auto; padding: 32px 16px; }
+h1 { margin-bottom: 4px; }
+.sub, .note { color: #94a3b8; }
+.note { font-size: 13px; margin-top: 24px; }
+.field { width: 100%; box-sizing: border-box; margin: 8px 0; padding: 12px; border-radius: 8px;
+  border: 1px solid #334155; background: #1e293b; color: inherit; font: inherit; }
+.row { display: flex; gap: 8px; margin-top: 8px; }
+button { padding: 10px 20px; border: 0; border-radius: 8px; background: #6366f1; color: #fff;
+  font-weight: 600; cursor: pointer; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+button.ghost { background: transparent; border: 1px solid #475569; }
+.card { margin-top: 20px; padding: 16px; border-radius: 12px; border: 1px solid #334155; }
+.card h2 { margin: 0 0 12px; }
+.card.real { background: #052e1c; border-color: #16a34a; }
+.card.fake { background: #3b0d0d; border-color: #dc2626; }
+.card.error { background: #3b0d0d; border-color: #dc2626; }
+.bar { height: 10px; background: #334155; border-radius: 6px; overflow: hidden; }
+.bar > div { height: 100%; background: #e2e8f0; }
